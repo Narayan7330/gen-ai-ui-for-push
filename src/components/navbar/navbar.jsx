@@ -13,13 +13,15 @@ const Navbar = () => {
 
       {/* Middle Section: Navigation Links */}
       <div className="navbar-mid">
-        {/* Changed href to scroll to the #contact ID */}
+        <a href="#about" className="nav-link">
+          About
+        </a>
         <a href="#contact" className="nav-link">
           Contact
         </a>
-        {/* Changed href to scroll to the #about ID */}
-        <a href="#about" className="nav-link">
-          About
+        {/* --- ADD THIS NEW LINK --- */}
+        <a href="#mood-tracker" className="nav-link">
+          Mood Tracker
         </a>
       </div>
 
